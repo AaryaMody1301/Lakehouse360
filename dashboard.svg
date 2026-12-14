@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="414" viewBox="0 0 1000 414">
+<rect width="100%" height="100%" rx="18" fill="#09182a"/>
+<g font-family="Arial,sans-serif" fill="#f4f8ff">
+<text x="46" y="51" fill="#54e4d2" font-size="20">LAKEHOUSE360    /    SYNTHETIC ORDERS</text>
+<text x="635" y="51" fill="#f4f8ff" font-size="21">2026-01-30  -  2026-02-01</text>
+<text x="46" y="115" fill="#afc7df" font-size="23">Revenue</text>
+<text x="46" y="168" fill="#f4f8ff" font-size="46">$205.00</text>
+<text x="356" y="115" fill="#afc7df" font-size="23">Orders</text>
+<text x="356" y="168" fill="#f4f8ff" font-size="46">2</text>
+<text x="666" y="115" fill="#afc7df" font-size="23">Average order</text>
+<text x="666" y="168" fill="#f4f8ff" font-size="46">$102.50</text>
+<text x="46" y="236" fill="#f4f8ff" font-size="24">Revenue by region at order date</text>
+<text x="46" y="297" fill="#f4f8ff" font-size="22">West</text>
+<rect x="185" y="275" width="620" height="24" rx="6" fill="#53dccc"/>
+<text x="837" y="297" fill="#f4f8ff" font-size="22">$125.00</text>
+<text x="46" y="359" fill="#f4f8ff" font-size="22">North</text>
+<rect x="185" y="337" width="397" height="24" rx="6" fill="#53dccc"/>
+<text x="837" y="359" fill="#f4f8ff" font-size="22">$80.00</text>
+</g></svg>
