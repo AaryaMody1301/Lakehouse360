@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" rx="18" fill="#09182a"/>
 <g font-family="Arial,sans-serif" fill="#f4f8ff">
 <text x="46" y="51" fill="#54e4d2" font-size="20">LAKEHOUSE360    /    SYNTHETIC ORDERS</text>
-<text x="635" y="51" fill="#f4f8ff" font-size="21">2026-01-30  -  2026-02-01</text>
+<text x="635" y="51" fill="#f4f8ff" font-size="21">2026-01-30  —  2026-02-01</text>
 <text x="46" y="115" fill="#afc7df" font-size="23">Revenue</text>
 <text x="46" y="168" fill="#f4f8ff" font-size="46">$205.00</text>
 <text x="356" y="115" fill="#afc7df" font-size="23">Orders</text>
